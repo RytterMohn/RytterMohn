@@ -203,9 +203,25 @@
       "en": "Backport to 2.x: replace category constants with CR and LF in tokenizers",
       "zh": "向 2.x 分支回移：在分词器中用 CR/LF 替换分类常量"
     },
+    "NVIDIA/garak#2500": {
+      "en": "Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng`",
+      "zh": "修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷"
+    },
     "NVIDIA/garak#2485": {
       "en": "Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers",
       "zh": "将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开"
+    },
+    "microsoft/PyRIT#4721": {
+      "en": "Drop empty tokens in `CodeAttackConverter` `PYTHON_STACK` encoding so outer delimiters preserve single-token char explosion",
+      "zh": "修复 `CodeAttackConverter` 栈编码在首尾空白或连字符下产生空 token 并破坏单 token 字符拆分的问题"
+    },
+    "microsoft/PyRIT#4621": {
+      "en": "Use single-brace `{objective}` placeholders in `crisis_management.yaml` so the psychosocial judge renders the real objective",
+      "zh": "修复 `crisis_management.yaml` 占位符语法错误，使心理安全评估裁判能正确渲染真实目标"
+    },
+    "microsoft/PyRIT#4575": {
+      "en": "Use a Crescendo-specific refusal rubric so cooperative off-objective early turns do not trigger unnecessary backtracks",
+      "zh": "为 `CrescendoAttack` 启用专用拒答评估 rubric，避免早期铺垫轮的合作回复被误判为拒答回溯"
     },
     "microsoft/PyRIT#4469": {
       "en": "Handle unmatched and nested `<document>` tags in `PromptShieldTarget` parser without dropping prompt text",
@@ -241,7 +257,7 @@
     }
   },
   "snapshot": {
-    "updated_at": "2026-11-28T08:16:18Z",
+    "updated_at": "2026-11-29T02:32:55Z",
     "user_repos": {
       "chaoxingDownload": {
         "stars": 64,
@@ -353,7 +369,7 @@
         "description": "CCluster is an efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle across distributed, multi-cloud GPU infrastructure"
       },
       "NVIDIA/garak": {
-        "stars": 10213,
+        "stars": 10222,
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner"
       },
@@ -363,17 +379,17 @@
         "description": "Apache OpenNLP"
       },
       "corazawaf/coraza": {
-        "stars": 4063,
+        "stars": 4065,
         "url": "https://github.com/corazawaf/coraza",
         "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library"
       },
       "elastic/elasticsearch": {
-        "stars": 78748,
+        "stars": 78742,
         "url": "https://github.com/elastic/elasticsearch",
         "description": "Free and Open Source, Distributed, RESTful Search Engine"
       },
       "microsoft/PyRIT": {
-        "stars": 5158,
+        "stars": 5172,
         "url": "https://github.com/microsoft/PyRIT",
         "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI."
       }
@@ -388,6 +404,26 @@
         "merged_at": "2026-11-20T22:08:42Z",
         "created_at": "2026-11-17T12:12:13Z",
         "updated_at": "2026-11-20T22:08:42Z"
+      },
+      {
+        "repo": "microsoft/PyRIT",
+        "number": 4621,
+        "title": "FIX: use single-brace objective placeholder in crisis_management.yaml",
+        "url": "https://github.com/microsoft/PyRIT/pull/4621",
+        "state": "closed",
+        "merged_at": "2026-11-28T23:44:16Z",
+        "created_at": "2026-11-25T07:31:54Z",
+        "updated_at": "2026-11-28T23:44:17Z"
+      },
+      {
+        "repo": "microsoft/PyRIT",
+        "number": 4469,
+        "title": "FIX: handle unmatched and nested document tags in PromptShieldTarget parser",
+        "url": "https://github.com/microsoft/PyRIT/pull/4469",
+        "state": "closed",
+        "merged_at": "2026-11-28T23:18:24Z",
+        "created_at": "2026-11-20T09:23:30Z",
+        "updated_at": "2026-11-28T23:18:24Z"
       },
       {
         "repo": "apache/opennlp",
@@ -443,13 +479,13 @@
       },
       {
         "repo": "microsoft/PyRIT",
-        "number": 4621,
-        "title": "FIX: use single-brace objective placeholder in crisis_management.yaml",
-        "url": "https://github.com/microsoft/PyRIT/pull/4621",
+        "number": 4721,
+        "title": "FIX: drop empty tokens in CodeAttackConverter PYTHON_STACK encoding",
+        "url": "https://github.com/microsoft/PyRIT/pull/4721",
         "state": "open",
         "merged_at": null,
-        "created_at": "2026-11-25T07:31:54Z",
-        "updated_at": "2026-11-28T06:57:45Z"
+        "created_at": "2026-11-28T16:37:17Z",
+        "updated_at": "2026-11-28T16:47:59Z"
       },
       {
         "repo": "microsoft/PyRIT",
@@ -459,17 +495,7 @@
         "state": "open",
         "merged_at": null,
         "created_at": "2026-11-23T10:54:03Z",
-        "updated_at": "2026-11-27T03:57:44Z"
-      },
-      {
-        "repo": "microsoft/PyRIT",
-        "number": 4469,
-        "title": "FIX: handle unmatched and nested document tags in PromptShieldTarget parser",
-        "url": "https://github.com/microsoft/PyRIT/pull/4469",
-        "state": "open",
-        "merged_at": null,
-        "created_at": "2026-11-20T09:23:30Z",
-        "updated_at": "2026-11-27T21:55:08Z"
+        "updated_at": "2026-11-28T12:48:39Z"
       },
       {
         "repo": "corazawaf/coraza",
@@ -509,7 +535,7 @@
         "state": "open",
         "merged_at": null,
         "created_at": "2026-11-19T12:14:24Z",
-        "updated_at": "2026-11-19T14:03:20Z"
+        "updated_at": "2026-11-28T15:27:40Z"
       },
       {
         "repo": "corazawaf/coraza",

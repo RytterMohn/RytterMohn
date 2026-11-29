@@ -8,7 +8,7 @@
 
 AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security, and Android Reverse Engineering
 
-- **4 merged upstream PRs** (Elasticsearch, Apache OpenNLP, NVIDIA ccluster) and **11 active PRs** under review.
+- **6 merged upstream PRs** (Elasticsearch, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster) and **10 active PRs** under review.
 - **16 public repositories**, led by EnvScope, UsbDetectionBypass, EasyHook, APKAgents, Native-Code-Malware-Detection.
 
 ### Projects
@@ -76,6 +76,13 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 ### Open Source Contributions
 
+#### AI Security & Red Teaming
+
+| Project | PR | Summary |
+| :---: | :---: | :--- |
+| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4621](https://github.com/microsoft/PyRIT/pull/4621) | Use single-brace `{objective}` placeholders in `crisis_management.yaml` so the psychosocial judge renders the real objective |
+| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4469](https://github.com/microsoft/PyRIT/pull/4469) | Handle unmatched and nested `<document>` tags in `PromptShieldTarget` parser without dropping prompt text |
+
 #### Search, NLP & Infrastructure
 
 | Project | PR | Summary |
@@ -86,17 +93,16 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | [NVIDIA ccluster (12★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | Report a clear error when inspecting a control plane without the ccluster API |
 
 <details open>
-<summary><strong>Active / Under Review PRs (11)</strong></summary>
+<summary><strong>Active / Under Review PRs (10)</strong></summary>
 
 #### AI Security & Red Teaming
 
 | Project | PR | Status | Summary |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (10.2k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | fix(analyze): fall back on negative Youden's J and use local RNG in bootstrap_ci |
+| [NVIDIA Garak (10.2k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng` |
 | [NVIDIA Garak (10.2k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `Open` | Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers |
-| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4621](https://github.com/microsoft/PyRIT/pull/4621) | `Open` | FIX: use single-brace objective placeholder in crisis_management.yaml |
-| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4575](https://github.com/microsoft/PyRIT/pull/4575) | `Open` | FIX: use Crescendo-specific refusal rubric for default refusal scorer |
-| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4469](https://github.com/microsoft/PyRIT/pull/4469) | `Open` | Handle unmatched and nested `<document>` tags in `PromptShieldTarget` parser without dropping prompt text |
+| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4721](https://github.com/microsoft/PyRIT/pull/4721) | `Open` | Drop empty tokens in `CodeAttackConverter` `PYTHON_STACK` encoding so outer delimiters preserve single-token char explosion |
+| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4575](https://github.com/microsoft/PyRIT/pull/4575) | `Open` | Use a Crescendo-specific refusal rubric so cooperative off-objective early turns do not trigger unnecessary backtracks |
 
 #### Web Security & WAF
 
@@ -121,7 +127,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防护与 Android 逆向分析
 
-- 已合并 **4 个上游开源 PR**（Elasticsearch, Apache OpenNLP, NVIDIA ccluster），另有 **11 个 PR** 审核中。
+- 已合并 **6 个上游开源 PR**（Elasticsearch, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster），另有 **10 个 PR** 审核中。
 - 共 **16 个公开自研仓库**，代表项目：EnvScope、UsbDetectionBypass、EasyHook、APKAgents、Native-Code-Malware-Detection。
 
 ### 自研项目
@@ -189,6 +195,13 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 
 ### 开源贡献
 
+#### AI 安全与红队评估
+
+| 项目 | PR | 修复内容 |
+| :---: | :---: | :--- |
+| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4621](https://github.com/microsoft/PyRIT/pull/4621) | 修复 `crisis_management.yaml` 占位符语法错误，使心理安全评估裁判能正确渲染真实目标 |
+| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4469](https://github.com/microsoft/PyRIT/pull/4469) | 修复 `PromptShieldTarget` 解析未配对/嵌套 `<document>` 标签时错分字段或静默丢弃 prompt 文本的缺陷 |
+
 #### 搜索、NLP 与基础设施
 
 | 项目 | PR | 修复内容 |
@@ -199,17 +212,16 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | [NVIDIA ccluster (12★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | 修复检查未启用 ccluster API 的控制平面时的错误上报处理 |
 
 <details open>
-<summary><strong>审核中 / 进行中的 PR（11 个）</strong></summary>
+<summary><strong>审核中 / 进行中的 PR（10 个）</strong></summary>
 
 #### AI 安全与红队评估
 
 | 项目 | PR | 状态 | 修复内容 |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (10.2k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | fix(analyze): fall back on negative Youden's J and use local RNG in bootstrap_ci |
+| [NVIDIA Garak (10.2k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | 修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷 |
 | [NVIDIA Garak (10.2k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `审核中` | 将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开 |
-| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4621](https://github.com/microsoft/PyRIT/pull/4621) | `审核中` | FIX: use single-brace objective placeholder in crisis_management.yaml |
-| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4575](https://github.com/microsoft/PyRIT/pull/4575) | `审核中` | FIX: use Crescendo-specific refusal rubric for default refusal scorer |
-| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4469](https://github.com/microsoft/PyRIT/pull/4469) | `审核中` | 修复 `PromptShieldTarget` 解析未配对/嵌套 `<document>` 标签时错分字段或静默丢弃 prompt 文本的缺陷 |
+| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4721](https://github.com/microsoft/PyRIT/pull/4721) | `审核中` | 修复 `CodeAttackConverter` 栈编码在首尾空白或连字符下产生空 token 并破坏单 token 字符拆分的问题 |
+| [Microsoft PyRIT (5.2k★)](https://github.com/microsoft/PyRIT) | [#4575](https://github.com/microsoft/PyRIT/pull/4575) | `审核中` | 为 `CrescendoAttack` 启用专用拒答评估 rubric，避免早期铺垫轮的合作回复被误判为拒答回溯 |
 
 #### Web 安全与 WAF 防护
 
@@ -230,4 +242,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-11-28T08:16:18Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-11-29T02:32:55Z`</sub>
