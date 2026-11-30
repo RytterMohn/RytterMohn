@@ -8,8 +8,8 @@
 
 AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security, and Android Reverse Engineering
 
-- **6 merged upstream PRs** (Elasticsearch, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster) and **11 active PRs** under review.
-- **16 public repositories**, led by EnvScope, UsbDetectionBypass, EasyHook, APKAgents, Native-Code-Malware-Detection.
+- **6 merged upstream PRs** (Elasticsearch, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster) and **12 active PRs** under review.
+- **17 public repositories**, led by EnvScope, UsbDetectionBypass, EasyHook, APKAgents, Native-Code-Malware-Detection.
 
 ### Projects
 
@@ -62,7 +62,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
     <tr>
       <td align="center">Automation</td>
       <td><a href="https://github.com/RytterMohn/chaoxingDownload">chaoxingDownload</a></td>
-      <td align="center">64★</td>
+      <td align="center">65★</td>
       <td>Batch courseware downloader script (PPT/PDF/video) published on GreasyFork with 10k+ downloads</td>
     </tr>
     <tr>
@@ -93,7 +93,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | [NVIDIA ccluster (12★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | Report a clear error when inspecting a control plane without the ccluster API |
 
 <details open>
-<summary><strong>Active / Under Review PRs (11)</strong></summary>
+<summary><strong>Active / Under Review PRs (12)</strong></summary>
 
 #### AI Security & Red Teaming
 
@@ -116,6 +116,12 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `Open` | Isolate mutable rule state when adding the same rule across multiple RuleGroups |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `Open` | Emit a warning when a SecRule omits an explicit phase in SecLang |
 
+#### Other Open Source
+
+| Project | PR | Status | Summary |
+| :---: | :---: | :---: | :--- |
+| [OpenClash (28.4k★)](https://github.com/vernesong/OpenClash) | [#5431](https://github.com/vernesong/OpenClash/pull/5431) | `Open` | fix: verify dashboard index.html and clean up empty residual UI directories |
+
 </details>
 
 ---
@@ -128,8 +134,8 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防护与 Android 逆向分析
 
-- 已合并 **6 个上游开源 PR**（Elasticsearch, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster），另有 **11 个 PR** 审核中。
-- 共 **16 个公开自研仓库**，代表项目：EnvScope、UsbDetectionBypass、EasyHook、APKAgents、Native-Code-Malware-Detection。
+- 已合并 **6 个上游开源 PR**（Elasticsearch, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster），另有 **12 个 PR** 审核中。
+- 共 **17 个公开自研仓库**，代表项目：EnvScope、UsbDetectionBypass、EasyHook、APKAgents、Native-Code-Malware-Detection。
 
 ### 自研项目
 
@@ -182,7 +188,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
     <tr>
       <td align="center">效率工具</td>
       <td><a href="https://github.com/RytterMohn/chaoxingDownload">chaoxingDownload</a></td>
-      <td align="center">64★</td>
+      <td align="center">65★</td>
       <td>超星学习通课件批量下载脚本（PPT/PDF/视频），已发布 GreasyFork，累计下载 1W+</td>
     </tr>
     <tr>
@@ -213,7 +219,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | [NVIDIA ccluster (12★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | 修复检查未启用 ccluster API 的控制平面时的错误上报处理 |
 
 <details open>
-<summary><strong>审核中 / 进行中的 PR（11 个）</strong></summary>
+<summary><strong>审核中 / 进行中的 PR（12 个）</strong></summary>
 
 #### AI 安全与红队评估
 
@@ -236,6 +242,12 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `审核中` | 修复同一规则添加到多个 RuleGroup 时共享可变状态引发的隔离问题 |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `审核中` | 在 SecLang 解析省略 phase 的规则时输出告警提示 |
 
+#### 其他开源项目
+
+| 项目 | PR | 状态 | 修复内容 |
+| :---: | :---: | :---: | :--- |
+| [OpenClash (28.4k★)](https://github.com/vernesong/OpenClash) | [#5431](https://github.com/vernesong/OpenClash/pull/5431) | `审核中` | fix: verify dashboard index.html and clean up empty residual UI directories |
+
 </details>
 
 ### 联系方式 / Contact
@@ -244,4 +256,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-11-29T07:50:29Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-11-30T08:50:35Z`</sub>
