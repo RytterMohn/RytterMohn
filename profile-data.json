@@ -257,7 +257,7 @@
     }
   },
   "snapshot": {
-    "updated_at": "2026-11-30T08:50:35Z",
+    "updated_at": "2026-12-01T16:27:53Z",
     "user_repos": {
       "chaoxingDownload": {
         "stars": 65,
@@ -370,12 +370,12 @@
     },
     "upstream_repos": {
       "NVIDIA/ccluster": {
-        "stars": 12,
+        "stars": 13,
         "url": "https://github.com/NVIDIA/ccluster",
         "description": "CCluster is an efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle across distributed, multi-cloud GPU infrastructure"
       },
       "NVIDIA/garak": {
-        "stars": 10249,
+        "stars": 10271,
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner"
       },
@@ -385,22 +385,22 @@
         "description": "Apache OpenNLP"
       },
       "corazawaf/coraza": {
-        "stars": 4067,
+        "stars": 4072,
         "url": "https://github.com/corazawaf/coraza",
         "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library"
       },
       "elastic/elasticsearch": {
-        "stars": 78844,
+        "stars": 78893,
         "url": "https://github.com/elastic/elasticsearch",
         "description": "Free and Open Source, Distributed, RESTful Search Engine"
       },
       "microsoft/PyRIT": {
-        "stars": 5198,
+        "stars": 5230,
         "url": "https://github.com/microsoft/PyRIT",
         "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI."
       },
       "vernesong/OpenClash": {
-        "stars": 28413,
+        "stars": 28427,
         "url": "https://github.com/vernesong/OpenClash",
         "description": "A Clash Client For OpenWrt"
       }
@@ -486,7 +486,7 @@
         "state": "open",
         "merged_at": null,
         "created_at": "2026-11-29T02:34:36Z",
-        "updated_at": "2026-11-29T02:34:36Z"
+        "updated_at": "2026-11-30T23:36:42Z"
       },
       {
         "repo": "NVIDIA/garak",
