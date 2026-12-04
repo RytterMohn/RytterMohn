@@ -257,7 +257,7 @@
     }
   },
   "snapshot": {
-    "updated_at": "2026-12-02T21:53:02Z",
+    "updated_at": "2026-12-04T01:21:09Z",
     "user_repos": {
       "chaoxingDownload": {
         "stars": 65,
@@ -375,7 +375,7 @@
         "description": "CCluster is an efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle across distributed, multi-cloud GPU infrastructure"
       },
       "NVIDIA/garak": {
-        "stars": 10288,
+        "stars": 10302,
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner"
       },
@@ -385,22 +385,22 @@
         "description": "Apache OpenNLP"
       },
       "corazawaf/coraza": {
-        "stars": 4075,
+        "stars": 4077,
         "url": "https://github.com/corazawaf/coraza",
         "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library"
       },
       "elastic/elasticsearch": {
-        "stars": 78935,
+        "stars": 78941,
         "url": "https://github.com/elastic/elasticsearch",
         "description": "Free and Open Source, Distributed, RESTful Search Engine"
       },
       "microsoft/PyRIT": {
-        "stars": 5248,
+        "stars": 5264,
         "url": "https://github.com/microsoft/PyRIT",
         "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI."
       },
       "vernesong/OpenClash": {
-        "stars": 28437,
+        "stars": 28447,
         "url": "https://github.com/vernesong/OpenClash",
         "description": "A Clash Client For OpenWrt"
       }
@@ -415,6 +415,16 @@
         "merged_at": "2026-11-20T22:08:42Z",
         "created_at": "2026-11-17T12:12:13Z",
         "updated_at": "2026-11-20T22:08:42Z"
+      },
+      {
+        "repo": "microsoft/PyRIT",
+        "number": 4721,
+        "title": "FIX: drop empty tokens in CodeAttackConverter PYTHON_STACK encoding",
+        "url": "https://github.com/microsoft/PyRIT/pull/4721",
+        "state": "closed",
+        "merged_at": "2026-12-03T08:41:04Z",
+        "created_at": "2026-11-28T16:37:17Z",
+        "updated_at": "2026-12-03T08:41:04Z"
       },
       {
         "repo": "microsoft/PyRIT",
@@ -517,16 +527,6 @@
         "merged_at": null,
         "created_at": "2026-11-20T07:41:18Z",
         "updated_at": "2026-11-20T07:41:18Z"
-      },
-      {
-        "repo": "microsoft/PyRIT",
-        "number": 4721,
-        "title": "FIX: drop empty tokens in CodeAttackConverter PYTHON_STACK encoding",
-        "url": "https://github.com/microsoft/PyRIT/pull/4721",
-        "state": "open",
-        "merged_at": null,
-        "created_at": "2026-11-28T16:37:17Z",
-        "updated_at": "2026-11-28T16:47:59Z"
       },
       {
         "repo": "corazawaf/coraza",
