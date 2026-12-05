@@ -8,7 +8,7 @@
 
 AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security, and Android Reverse Engineering
 
-- **8 merged upstream PRs** (Elasticsearch, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster) and **10 active PRs** under review.
+- **9 merged upstream PRs** (Elasticsearch, OpenClash, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster) and **9 active PRs** under review.
 - **17 public repositories**, led by EnvScope, UsbDetectionBypass, EasyHook, APKAgents, Native-Code-Malware-Detection.
 
 ### Projects
@@ -94,8 +94,14 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | Use UnicodeWhitespace line breaks in tokenizers when keepNewLines is enabled |
 | [NVIDIA ccluster (13★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | Report a clear error when inspecting a control plane without the ccluster API |
 
+#### Other Open Source
+
+| Project | PR | Summary |
+| :---: | :---: | :--- |
+| [OpenClash (28.4k★)](https://github.com/vernesong/OpenClash) | [#5431](https://github.com/vernesong/OpenClash/pull/5431) | fix: verify dashboard index.html and clean up empty residual UI directories |
+
 <details open>
-<summary><strong>Active / Under Review PRs (10)</strong></summary>
+<summary><strong>Active / Under Review PRs (9)</strong></summary>
 
 #### AI Security & Red Teaming
 
@@ -116,12 +122,6 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `Open` | Isolate mutable rule state when adding the same rule across multiple RuleGroups |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `Open` | Emit a warning when a SecRule omits an explicit phase in SecLang |
 
-#### Other Open Source
-
-| Project | PR | Status | Summary |
-| :---: | :---: | :---: | :--- |
-| [OpenClash (28.4k★)](https://github.com/vernesong/OpenClash) | [#5431](https://github.com/vernesong/OpenClash/pull/5431) | `Open` | fix: verify dashboard index.html and clean up empty residual UI directories |
-
 </details>
 
 ---
@@ -134,7 +134,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防护与 Android 逆向分析
 
-- 已合并 **8 个上游开源 PR**（Elasticsearch, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster），另有 **10 个 PR** 审核中。
+- 已合并 **9 个上游开源 PR**（Elasticsearch, OpenClash, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster），另有 **9 个 PR** 审核中。
 - 共 **17 个公开自研仓库**，代表项目：EnvScope、UsbDetectionBypass、EasyHook、APKAgents、Native-Code-Malware-Detection。
 
 ### 自研项目
@@ -220,8 +220,14 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | 在启用 keepNewLines 时使分词器统一采用 UnicodeWhitespace 换行判定 |
 | [NVIDIA ccluster (13★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | 修复检查未启用 ccluster API 的控制平面时的错误上报处理 |
 
+#### 其他开源项目
+
+| 项目 | PR | 修复内容 |
+| :---: | :---: | :--- |
+| [OpenClash (28.4k★)](https://github.com/vernesong/OpenClash) | [#5431](https://github.com/vernesong/OpenClash/pull/5431) | fix: verify dashboard index.html and clean up empty residual UI directories |
+
 <details open>
-<summary><strong>审核中 / 进行中的 PR（10 个）</strong></summary>
+<summary><strong>审核中 / 进行中的 PR（9 个）</strong></summary>
 
 #### AI 安全与红队评估
 
@@ -242,12 +248,6 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `审核中` | 修复同一规则添加到多个 RuleGroup 时共享可变状态引发的隔离问题 |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `审核中` | 在 SecLang 解析省略 phase 的规则时输出告警提示 |
 
-#### 其他开源项目
-
-| 项目 | PR | 状态 | 修复内容 |
-| :---: | :---: | :---: | :--- |
-| [OpenClash (28.4k★)](https://github.com/vernesong/OpenClash) | [#5431](https://github.com/vernesong/OpenClash/pull/5431) | `审核中` | fix: verify dashboard index.html and clean up empty residual UI directories |
-
 </details>
 
 ### 联系方式 / Contact
@@ -256,4 +256,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-12-04T01:21:09Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-12-05T08:13:56Z`</sub>
