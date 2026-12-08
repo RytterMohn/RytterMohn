@@ -257,10 +257,10 @@
     }
   },
   "snapshot": {
-    "updated_at": "2026-12-07T08:45:47Z",
+    "updated_at": "2026-12-08T11:08:01Z",
     "user_repos": {
       "chaoxingDownload": {
-        "stars": 66,
+        "stars": 67,
         "language": "JavaScript",
         "description": "超星学习通资源下载脚本（PPT/PDF/视频）：一键选择/批量下载 + 进度提示 + D 键全下 PDF；已发布 GreasyFork，累计下载 1W+。",
         "url": "https://github.com/RytterMohn/chaoxingDownload"
@@ -375,32 +375,32 @@
         "description": "CCluster is an efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle across distributed, multi-cloud GPU infrastructure"
       },
       "NVIDIA/garak": {
-        "stars": 10337,
+        "stars": 10352,
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner"
       },
       "apache/opennlp": {
-        "stars": 1605,
+        "stars": 1606,
         "url": "https://github.com/apache/opennlp",
         "description": "Apache OpenNLP"
       },
       "corazawaf/coraza": {
-        "stars": 4084,
+        "stars": 4089,
         "url": "https://github.com/corazawaf/coraza",
         "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library"
       },
       "elastic/elasticsearch": {
-        "stars": 79020,
+        "stars": 78997,
         "url": "https://github.com/elastic/elasticsearch",
         "description": "Free and Open Source, Distributed, RESTful Search Engine"
       },
       "microsoft/PyRIT": {
-        "stars": 5293,
+        "stars": 5302,
         "url": "https://github.com/microsoft/PyRIT",
         "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI."
       },
       "vernesong/OpenClash": {
-        "stars": 28483,
+        "stars": 28496,
         "url": "https://github.com/vernesong/OpenClash",
         "description": "A Clash Client For OpenWrt"
       }
@@ -467,6 +467,16 @@
         "updated_at": "2026-11-28T23:18:24Z"
       },
       {
+        "repo": "corazawaf/coraza",
+        "number": 1877,
+        "title": "fix(auditlog): implement Close on httpsWriter to prevent nil-pointer panic",
+        "url": "https://github.com/corazawaf/coraza/pull/1877",
+        "state": "closed",
+        "merged_at": "2026-12-07T14:09:04Z",
+        "created_at": "2026-11-21T04:50:56Z",
+        "updated_at": "2026-12-07T14:09:56Z"
+      },
+      {
         "repo": "apache/opennlp",
         "number": 1592,
         "title": "[2.x] GH-1582: Replace category constants with CR and LF in tokenizers",
@@ -529,14 +539,14 @@
         "updated_at": "2026-11-20T07:41:18Z"
       },
       {
-        "repo": "corazawaf/coraza",
-        "number": 1877,
-        "title": "fix(auditlog): implement Close on httpsWriter to prevent nil-pointer panic",
-        "url": "https://github.com/corazawaf/coraza/pull/1877",
+        "repo": "microsoft/PyRIT",
+        "number": 5042,
+        "title": "FEAT: add garak PDFInjection scenario",
+        "url": "https://github.com/microsoft/PyRIT/pull/5042",
         "state": "open",
         "merged_at": null,
-        "created_at": "2026-11-21T04:50:56Z",
-        "updated_at": "2026-11-21T04:54:19Z"
+        "created_at": "2026-12-08T06:12:16Z",
+        "updated_at": "2026-12-08T06:47:59Z"
       },
       {
         "repo": "corazawaf/coraza",

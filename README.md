@@ -8,7 +8,7 @@
 
 AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security, and Android Reverse Engineering
 
-- **9 merged upstream PRs** (Elasticsearch, OpenClash, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster) and **9 active PRs** under review.
+- **10 merged upstream PRs** (Elasticsearch, OpenClash, Microsoft PyRIT, Coraza WAF, Apache OpenNLP, NVIDIA ccluster) and **9 active PRs** under review.
 - **17 public repositories**, led by EnvScope, UsbDetectionBypass, EasyHook, APKAgents, Native-Code-Malware-Detection.
 
 ### Projects
@@ -62,7 +62,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
     <tr>
       <td align="center">Automation</td>
       <td><a href="https://github.com/RytterMohn/chaoxingDownload">chaoxingDownload</a></td>
-      <td align="center">66★</td>
+      <td align="center">67★</td>
       <td>Batch courseware downloader script (PPT/PDF/video) published on GreasyFork with 10k+ downloads</td>
     </tr>
     <tr>
@@ -84,6 +84,12 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | [Microsoft PyRIT (5.3k★)](https://github.com/microsoft/PyRIT) | [#4621](https://github.com/microsoft/PyRIT/pull/4621) | Use single-brace `{objective}` placeholders in `crisis_management.yaml` so the psychosocial judge renders the real objective |
 | [Microsoft PyRIT (5.3k★)](https://github.com/microsoft/PyRIT) | [#4575](https://github.com/microsoft/PyRIT/pull/4575) | Use a Crescendo-specific refusal rubric so cooperative off-objective early turns do not trigger unnecessary backtracks |
 | [Microsoft PyRIT (5.3k★)](https://github.com/microsoft/PyRIT) | [#4469](https://github.com/microsoft/PyRIT/pull/4469) | Handle unmatched and nested `<document>` tags in `PromptShieldTarget` parser without dropping prompt text |
+
+#### Web Security & WAF
+
+| Project | PR | Summary |
+| :---: | :---: | :--- |
+| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1877](https://github.com/corazawaf/coraza/pull/1877) | Implement `Close()` on `httpsWriter` to prevent nil-pointer dereference panic and release idle connections |
 
 #### Search, NLP & Infrastructure
 
@@ -107,15 +113,15 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 | Project | PR | Status | Summary |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (10.3k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `Open` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
-| [NVIDIA Garak (10.3k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng` |
-| [NVIDIA Garak (10.3k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `Open` | Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers |
+| [NVIDIA Garak (10.4k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `Open` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
+| [NVIDIA Garak (10.4k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng` |
+| [NVIDIA Garak (10.4k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `Open` | Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers |
+| [Microsoft PyRIT (5.3k★)](https://github.com/microsoft/PyRIT) | [#5042](https://github.com/microsoft/PyRIT/pull/5042) | `Open` | FEAT: add garak PDFInjection scenario |
 
 #### Web Security & WAF
 
 | Project | PR | Status | Summary |
 | :---: | :---: | :---: | :--- |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1877](https://github.com/corazawaf/coraza/pull/1877) | `Open` | Implement `Close()` on `httpsWriter` to prevent nil-pointer dereference panic and release idle connections |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1875](https://github.com/corazawaf/coraza/pull/1875) | `Open` | Append unique MIME types across multiple `SecResponseBodyMimeType` directives using whitespace tokenization |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1872](https://github.com/corazawaf/coraza/pull/1872) | `Open` | Enforce Phase 3 response header interruptions on implicit HTTP 200 OK responses in `rwInterceptor` |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1870](https://github.com/corazawaf/coraza/pull/1870) | `Open` | Treat `host:port` syslog audit log targets as TCP instead of misparsing the hostname as a URL scheme |
@@ -134,7 +140,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防护与 Android 逆向分析
 
-- 已合并 **9 个上游开源 PR**（Elasticsearch, OpenClash, Microsoft PyRIT, Apache OpenNLP, NVIDIA ccluster），另有 **9 个 PR** 审核中。
+- 已合并 **10 个上游开源 PR**（Elasticsearch, OpenClash, Microsoft PyRIT, Coraza WAF, Apache OpenNLP, NVIDIA ccluster），另有 **9 个 PR** 审核中。
 - 共 **17 个公开自研仓库**，代表项目：EnvScope、UsbDetectionBypass、EasyHook、APKAgents、Native-Code-Malware-Detection。
 
 ### 自研项目
@@ -188,7 +194,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
     <tr>
       <td align="center">效率工具</td>
       <td><a href="https://github.com/RytterMohn/chaoxingDownload">chaoxingDownload</a></td>
-      <td align="center">66★</td>
+      <td align="center">67★</td>
       <td>超星学习通课件批量下载脚本（PPT/PDF/视频），已发布 GreasyFork，累计下载 1W+</td>
     </tr>
     <tr>
@@ -210,6 +216,12 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | [Microsoft PyRIT (5.3k★)](https://github.com/microsoft/PyRIT) | [#4621](https://github.com/microsoft/PyRIT/pull/4621) | 修复 `crisis_management.yaml` 占位符语法错误，使心理安全评估裁判能正确渲染真实目标 |
 | [Microsoft PyRIT (5.3k★)](https://github.com/microsoft/PyRIT) | [#4575](https://github.com/microsoft/PyRIT/pull/4575) | 为 `CrescendoAttack` 启用专用拒答评估 rubric，避免早期铺垫轮的合作回复被误判为拒答回溯 |
 | [Microsoft PyRIT (5.3k★)](https://github.com/microsoft/PyRIT) | [#4469](https://github.com/microsoft/PyRIT/pull/4469) | 修复 `PromptShieldTarget` 解析未配对/嵌套 `<document>` 标签时错分字段或静默丢弃 prompt 文本的缺陷 |
+
+#### Web 安全与 WAF 防护
+
+| 项目 | PR | 修复内容 |
+| :---: | :---: | :--- |
+| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1877](https://github.com/corazawaf/coraza/pull/1877) | 为 `httpsWriter` 显式实现 `Close()` 方法，修复未初始化 `io.Closer` 导致的空指针 panic 并释放空闲连接 |
 
 #### 搜索、NLP 与基础设施
 
@@ -233,15 +245,15 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 
 | 项目 | PR | 状态 | 修复内容 |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (10.3k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `审核中` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
-| [NVIDIA Garak (10.3k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | 修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷 |
-| [NVIDIA Garak (10.3k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `审核中` | 将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开 |
+| [NVIDIA Garak (10.4k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `审核中` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
+| [NVIDIA Garak (10.4k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | 修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷 |
+| [NVIDIA Garak (10.4k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `审核中` | 将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开 |
+| [Microsoft PyRIT (5.3k★)](https://github.com/microsoft/PyRIT) | [#5042](https://github.com/microsoft/PyRIT/pull/5042) | `审核中` | FEAT: add garak PDFInjection scenario |
 
 #### Web 安全与 WAF 防护
 
 | 项目 | PR | 状态 | 修复内容 |
 | :---: | :---: | :---: | :--- |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1877](https://github.com/corazawaf/coraza/pull/1877) | `审核中` | 为 `httpsWriter` 显式实现 `Close()` 方法，修复未初始化 `io.Closer` 导致的空指针 panic 并释放空闲连接 |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1875](https://github.com/corazawaf/coraza/pull/1875) | `审核中` | 修复 `SecResponseBodyMimeType` 覆盖既有 MIME 类型及空白切分缺陷，改为按空白分词并去重追加 |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1872](https://github.com/corazawaf/coraza/pull/1872) | `审核中` | 修复 HTTP 拦截器在隐式 200 OK 响应路径下未正确执行 Phase 3 拦截规则的问题 |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1870](https://github.com/corazawaf/coraza/pull/1870) | `审核中` | 修复 `SecAuditLog` 配置 `host:port` 时把主机名误解析为 URL scheme 导致 syslog 初始化失败的问题 |
@@ -256,4 +268,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-12-07T08:45:47Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-12-08T11:08:01Z`</sub>
