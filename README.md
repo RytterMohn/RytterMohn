@@ -26,7 +26,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
     <tr>
       <td align="center">Android&nbsp;Security</td>
       <td><a href="https://github.com/RytterMohn/EnvScope">EnvScope</a></td>
-      <td align="center">45★</td>
+      <td align="center">47★</td>
       <td>Android runtime self-check APK with Kotlin + Native C++ cross-checks for Frida, Xposed/LSPosed, Riru, Zygisk/Magisk, and hook artifacts</td>
     </tr>
     <tr>
@@ -38,7 +38,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
     <tr>
       <td align="center">Android&nbsp;Reverse</td>
       <td><a href="https://github.com/RytterMohn/EasyHook">EasyHook</a></td>
-      <td align="center">40★</td>
+      <td align="center">41★</td>
       <td>Windows desktop IDE for Android Frida scripts supporting device management, process Attach/Spawn injection, script editing, and live logs</td>
     </tr>
     <tr>
@@ -62,7 +62,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
     <tr>
       <td align="center">Automation</td>
       <td><a href="https://github.com/RytterMohn/chaoxingDownload">chaoxingDownload</a></td>
-      <td align="center">69★</td>
+      <td align="center">71★</td>
       <td>Batch courseware downloader script (PPT/PDF/video) published on GreasyFork with 10k+ downloads</td>
     </tr>
     <tr>
@@ -95,7 +95,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 | Project | PR | Summary |
 | :---: | :---: | :--- |
-| [Elasticsearch (79.2k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | Add mutation coverage tests for field mapping responses |
+| [Elasticsearch (79.4k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | Add mutation coverage tests for field mapping responses |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1592](https://github.com/apache/opennlp/pull/1592) | Backport to 2.x: replace category constants with CR and LF in tokenizers |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | Use UnicodeWhitespace line breaks in tokenizers when keepNewLines is enabled |
 | [NVIDIA ccluster (15★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | Report a clear error when inspecting a control plane without the ccluster API |
@@ -158,7 +158,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
     <tr>
       <td align="center">Android&nbsp;安全</td>
       <td><a href="https://github.com/RytterMohn/EnvScope">EnvScope</a></td>
-      <td align="center">45★</td>
+      <td align="center">47★</td>
       <td>Android 运行环境自检 APK，结合 Kotlin 与 Native C++ 交叉检测 Frida、Xposed/LSPosed、Riru、Zygisk/Magisk 等动态注入痕迹</td>
     </tr>
     <tr>
@@ -170,7 +170,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
     <tr>
       <td align="center">Android&nbsp;逆向</td>
       <td><a href="https://github.com/RytterMohn/EasyHook">EasyHook</a></td>
-      <td align="center">40★</td>
+      <td align="center">41★</td>
       <td>Windows 桌面端 Android Frida 脚本 IDE，支持设备连接、进程 Attach/Spawn 注入、脚本管理与实时日志</td>
     </tr>
     <tr>
@@ -194,7 +194,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
     <tr>
       <td align="center">效率工具</td>
       <td><a href="https://github.com/RytterMohn/chaoxingDownload">chaoxingDownload</a></td>
-      <td align="center">69★</td>
+      <td align="center">71★</td>
       <td>超星学习通课件批量下载脚本（PPT/PDF/视频），已发布 GreasyFork，累计下载 1W+</td>
     </tr>
     <tr>
@@ -227,7 +227,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 
 | 项目 | PR | 修复内容 |
 | :---: | :---: | :--- |
-| [Elasticsearch (79.2k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | 为字段映射响应（field mapping responses）补充变异测试覆盖 |
+| [Elasticsearch (79.4k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | 为字段映射响应（field mapping responses）补充变异测试覆盖 |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1592](https://github.com/apache/opennlp/pull/1592) | 向 2.x 分支回移：在分词器中用 CR/LF 替换分类常量 |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | 在启用 keepNewLines 时使分词器统一采用 UnicodeWhitespace 换行判定 |
 | [NVIDIA ccluster (15★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | 修复检查未启用 ccluster API 的控制平面时的错误上报处理 |
@@ -268,4 +268,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-12-09T11:51:20Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-12-10T14:44:21Z`</sub>
