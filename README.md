@@ -62,7 +62,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
     <tr>
       <td align="center">Automation</td>
       <td><a href="https://github.com/RytterMohn/chaoxingDownload">chaoxingDownload</a></td>
-      <td align="center">71★</td>
+      <td align="center">72★</td>
       <td>Batch courseware downloader script (PPT/PDF/video) published on GreasyFork with 10k+ downloads</td>
     </tr>
     <tr>
@@ -194,7 +194,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
     <tr>
       <td align="center">效率工具</td>
       <td><a href="https://github.com/RytterMohn/chaoxingDownload">chaoxingDownload</a></td>
-      <td align="center">71★</td>
+      <td align="center">72★</td>
       <td>超星学习通课件批量下载脚本（PPT/PDF/视频），已发布 GreasyFork，累计下载 1W+</td>
     </tr>
     <tr>
@@ -268,4 +268,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-12-11T15:34:26Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-12-12T14:59:43Z`</sub>
