@@ -8,7 +8,7 @@
 
 AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security, and Android Reverse Engineering
 
-- **10 merged upstream PRs** (Elasticsearch, OpenClash, Microsoft PyRIT, Coraza WAF, Apache OpenNLP, NVIDIA ccluster) and **9 active PRs** under review.
+- **10 merged upstream PRs** (Elasticsearch, OpenClash, Microsoft PyRIT, Coraza WAF, Apache OpenNLP, NVIDIA ccluster) and **10 active PRs** under review.
 - **17 public repositories**, led by EnvScope, UsbDetectionBypass, EasyHook, APKAgents, Native-Code-Malware-Detection.
 
 ### Projects
@@ -107,7 +107,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | [OpenClash (28.5k★)](https://github.com/vernesong/OpenClash) | [#5431](https://github.com/vernesong/OpenClash/pull/5431) | fix: verify dashboard index.html and clean up empty residual UI directories |
 
 <details open>
-<summary><strong>Active / Under Review PRs (9)</strong></summary>
+<summary><strong>Active / Under Review PRs (10)</strong></summary>
 
 #### AI Security & Red Teaming
 
@@ -128,6 +128,12 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `Open` | Isolate mutable rule state when adding the same rule across multiple RuleGroups |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `Open` | Emit a warning when a SecRule omits an explicit phase in SecLang |
 
+#### Other Open Source
+
+| Project | PR | Status | Summary |
+| :---: | :---: | :---: | :--- |
+| [Florida (2.3k★)](https://github.com/Ylarod/Florida) | [#45](https://github.com/Ylarod/Florida/pull/45) | `Open` | Fix Frida 17.31.1 patch compatibility and prevent empty CI releases |
+
 </details>
 
 ---
@@ -140,7 +146,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防护与 Android 逆向分析
 
-- 已合并 **10 个上游开源 PR**（Elasticsearch, OpenClash, Microsoft PyRIT, Coraza WAF, Apache OpenNLP, NVIDIA ccluster），另有 **9 个 PR** 审核中。
+- 已合并 **10 个上游开源 PR**（Elasticsearch, OpenClash, Microsoft PyRIT, Coraza WAF, Apache OpenNLP, NVIDIA ccluster），另有 **10 个 PR** 审核中。
 - 共 **17 个公开自研仓库**，代表项目：EnvScope、UsbDetectionBypass、EasyHook、APKAgents、Native-Code-Malware-Detection。
 
 ### 自研项目
@@ -239,7 +245,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | [OpenClash (28.5k★)](https://github.com/vernesong/OpenClash) | [#5431](https://github.com/vernesong/OpenClash/pull/5431) | fix: verify dashboard index.html and clean up empty residual UI directories |
 
 <details open>
-<summary><strong>审核中 / 进行中的 PR（9 个）</strong></summary>
+<summary><strong>审核中 / 进行中的 PR（10 个）</strong></summary>
 
 #### AI 安全与红队评估
 
@@ -260,6 +266,12 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `审核中` | 修复同一规则添加到多个 RuleGroup 时共享可变状态引发的隔离问题 |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `审核中` | 在 SecLang 解析省略 phase 的规则时输出告警提示 |
 
+#### 其他开源项目
+
+| 项目 | PR | 状态 | 修复内容 |
+| :---: | :---: | :---: | :--- |
+| [Florida (2.3k★)](https://github.com/Ylarod/Florida) | [#45](https://github.com/Ylarod/Florida/pull/45) | `审核中` | Fix Frida 17.31.1 patch compatibility and prevent empty CI releases |
+
 </details>
 
 ### 联系方式 / Contact
@@ -268,4 +280,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-12-12T14:59:43Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-12-13T13:44:35Z`</sub>

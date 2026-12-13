@@ -257,7 +257,7 @@
     }
   },
   "snapshot": {
-    "updated_at": "2026-12-12T14:59:43Z",
+    "updated_at": "2026-12-13T13:44:35Z",
     "user_repos": {
       "chaoxingDownload": {
         "stars": 72,
@@ -375,9 +375,14 @@
         "description": "CCluster is an efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle across distributed, multi-cloud GPU infrastructure"
       },
       "NVIDIA/garak": {
-        "stars": 10411,
+        "stars": 10417,
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner"
+      },
+      "Ylarod/Florida": {
+        "stars": 2316,
+        "url": "https://github.com/Ylarod/Florida",
+        "description": "基础反检测 frida-server / Basic anti-detection frida-server"
       },
       "apache/opennlp": {
         "stars": 1607,
@@ -385,22 +390,22 @@
         "description": "Apache OpenNLP"
       },
       "corazawaf/coraza": {
-        "stars": 4103,
+        "stars": 4106,
         "url": "https://github.com/corazawaf/coraza",
         "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library"
       },
       "elastic/elasticsearch": {
-        "stars": 79486,
+        "stars": 79491,
         "url": "https://github.com/elastic/elasticsearch",
         "description": "Free and Open Source, Distributed, RESTful Search Engine"
       },
       "microsoft/PyRIT": {
-        "stars": 5342,
+        "stars": 5344,
         "url": "https://github.com/microsoft/PyRIT",
         "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI."
       },
       "vernesong/OpenClash": {
-        "stars": 28535,
+        "stars": 28546,
         "url": "https://github.com/vernesong/OpenClash",
         "description": "A Clash Client For OpenWrt"
       }
@@ -546,7 +551,7 @@
         "state": "open",
         "merged_at": null,
         "created_at": "2026-12-08T06:12:16Z",
-        "updated_at": "2026-12-08T06:47:59Z"
+        "updated_at": "2026-12-12T15:42:28Z"
       },
       {
         "repo": "corazawaf/coraza",
@@ -597,6 +602,16 @@
         "merged_at": null,
         "created_at": "2026-11-18T12:30:19Z",
         "updated_at": "2026-11-27T03:58:13Z"
+      },
+      {
+        "repo": "Ylarod/Florida",
+        "number": 45,
+        "title": "Fix Frida 17.31.1 patch compatibility and prevent empty CI releases",
+        "url": "https://github.com/Ylarod/Florida/pull/45",
+        "state": "open",
+        "merged_at": null,
+        "created_at": "2026-12-12T15:36:59Z",
+        "updated_at": "2026-12-12T15:36:59Z"
       }
     ]
   }
