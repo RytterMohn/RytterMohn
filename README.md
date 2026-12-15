@@ -98,7 +98,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | [Elasticsearch (79.5k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | Add mutation coverage tests for field mapping responses |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1592](https://github.com/apache/opennlp/pull/1592) | Backport to 2.x: replace category constants with CR and LF in tokenizers |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | Use UnicodeWhitespace line breaks in tokenizers when keepNewLines is enabled |
-| [NVIDIA ccluster (15★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | Report a clear error when inspecting a control plane without the ccluster API |
+| [NVIDIA ccluster (16★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | Report a clear error when inspecting a control plane without the ccluster API |
 
 #### Other Open Source
 
@@ -236,7 +236,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | [Elasticsearch (79.5k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | 为字段映射响应（field mapping responses）补充变异测试覆盖 |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1592](https://github.com/apache/opennlp/pull/1592) | 向 2.x 分支回移：在分词器中用 CR/LF 替换分类常量 |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | 在启用 keepNewLines 时使分词器统一采用 UnicodeWhitespace 换行判定 |
-| [NVIDIA ccluster (15★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | 修复检查未启用 ccluster API 的控制平面时的错误上报处理 |
+| [NVIDIA ccluster (16★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | 修复检查未启用 ccluster API 的控制平面时的错误上报处理 |
 
 #### 其他开源项目
 
@@ -280,4 +280,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-12-14T14:42:42Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-12-15T19:45:06Z`</sub>
