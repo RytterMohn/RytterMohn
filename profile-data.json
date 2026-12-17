@@ -257,7 +257,7 @@
     }
   },
   "snapshot": {
-    "updated_at": "2026-12-16T11:51:46Z",
+    "updated_at": "2026-12-17T06:22:09Z",
     "user_repos": {
       "chaoxingDownload": {
         "stars": 73,
@@ -375,37 +375,37 @@
         "description": "CCluster is an efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle across distributed, multi-cloud GPU infrastructure"
       },
       "NVIDIA/garak": {
-        "stars": 10459,
+        "stars": 10467,
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner"
       },
       "Ylarod/Florida": {
-        "stars": 2323,
+        "stars": 2324,
         "url": "https://github.com/Ylarod/Florida",
         "description": "基础反检测 frida-server / Basic anti-detection frida-server"
       },
       "apache/opennlp": {
-        "stars": 1607,
+        "stars": 1606,
         "url": "https://github.com/apache/opennlp",
         "description": "Apache OpenNLP"
       },
       "corazawaf/coraza": {
-        "stars": 4114,
+        "stars": 4116,
         "url": "https://github.com/corazawaf/coraza",
         "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library"
       },
       "elastic/elasticsearch": {
-        "stars": 79534,
+        "stars": 79542,
         "url": "https://github.com/elastic/elasticsearch",
         "description": "Free and Open Source, Distributed, RESTful Search Engine"
       },
       "microsoft/PyRIT": {
-        "stars": 5371,
+        "stars": 5380,
         "url": "https://github.com/microsoft/PyRIT",
         "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI."
       },
       "vernesong/OpenClash": {
-        "stars": 28570,
+        "stars": 28574,
         "url": "https://github.com/vernesong/OpenClash",
         "description": "A Clash Client For OpenWrt"
       }
@@ -561,7 +561,7 @@
         "state": "open",
         "merged_at": null,
         "created_at": "2026-11-20T03:48:40Z",
-        "updated_at": "2026-11-20T03:51:55Z"
+        "updated_at": "2026-12-16T15:13:24Z"
       },
       {
         "repo": "corazawaf/coraza",
@@ -571,7 +571,7 @@
         "state": "open",
         "merged_at": null,
         "created_at": "2026-11-19T16:45:18Z",
-        "updated_at": "2026-11-19T17:02:55Z"
+        "updated_at": "2026-12-16T15:13:24Z"
       },
       {
         "repo": "corazawaf/coraza",
@@ -581,7 +581,7 @@
         "state": "open",
         "merged_at": null,
         "created_at": "2026-11-19T12:14:24Z",
-        "updated_at": "2026-11-28T15:27:40Z"
+        "updated_at": "2026-12-16T15:13:25Z"
       },
       {
         "repo": "corazawaf/coraza",
@@ -591,7 +591,7 @@
         "state": "open",
         "merged_at": null,
         "created_at": "2026-11-18T15:49:10Z",
-        "updated_at": "2026-11-27T04:06:51Z"
+        "updated_at": "2026-12-16T15:13:25Z"
       },
       {
         "repo": "corazawaf/coraza",
@@ -601,7 +601,7 @@
         "state": "open",
         "merged_at": null,
         "created_at": "2026-11-18T12:30:19Z",
-        "updated_at": "2026-11-27T03:58:13Z"
+        "updated_at": "2026-12-16T15:13:25Z"
       },
       {
         "repo": "Ylarod/Florida",
