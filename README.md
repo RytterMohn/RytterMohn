@@ -8,7 +8,7 @@
 
 AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security, and Android Reverse Engineering
 
-- **10 merged upstream PRs** (Elasticsearch, OpenClash, Microsoft PyRIT, Coraza WAF, Apache OpenNLP, NVIDIA ccluster) and **10 active PRs** under review.
+- **11 merged upstream PRs** (Elasticsearch, OpenClash, Microsoft PyRIT, Coraza WAF, Apache OpenNLP, NVIDIA ccluster) and **7 active PRs** under review.
 - **17 public repositories**, led by EnvScope, UsbDetectionBypass, EasyHook, APKAgents, Native-Code-Malware-Detection.
 
 ### Projects
@@ -26,7 +26,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
     <tr>
       <td align="center">Android&nbsp;Security</td>
       <td><a href="https://github.com/RytterMohn/EnvScope">EnvScope</a></td>
-      <td align="center">47★</td>
+      <td align="center">49★</td>
       <td>Android runtime self-check APK with Kotlin + Native C++ cross-checks for Frida, Xposed/LSPosed, Riru, Zygisk/Magisk, and hook artifacts</td>
     </tr>
     <tr>
@@ -90,12 +90,13 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | Project | PR | Summary |
 | :---: | :---: | :--- |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1877](https://github.com/corazawaf/coraza/pull/1877) | Implement `Close()` on `httpsWriter` to prevent nil-pointer dereference panic and release idle connections |
+| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1870](https://github.com/corazawaf/coraza/pull/1870) | Treat `host:port` syslog audit log targets as TCP instead of misparsing the hostname as a URL scheme |
 
 #### Search, NLP & Infrastructure
 
 | Project | PR | Summary |
 | :---: | :---: | :--- |
-| [Elasticsearch (79.5k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | Add mutation coverage tests for field mapping responses |
+| [Elasticsearch (79.6k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | Add mutation coverage tests for field mapping responses |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1592](https://github.com/apache/opennlp/pull/1592) | Backport to 2.x: replace category constants with CR and LF in tokenizers |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | Use UnicodeWhitespace line breaks in tokenizers when keepNewLines is enabled |
 | [NVIDIA ccluster (16★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | Report a clear error when inspecting a control plane without the ccluster API |
@@ -107,7 +108,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | [OpenClash (28.6k★)](https://github.com/vernesong/OpenClash) | [#5431](https://github.com/vernesong/OpenClash/pull/5431) | fix: verify dashboard index.html and clean up empty residual UI directories |
 
 <details open>
-<summary><strong>Active / Under Review PRs (10)</strong></summary>
+<summary><strong>Active / Under Review PRs (7)</strong></summary>
 
 #### AI Security & Red Teaming
 
@@ -122,9 +123,6 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 | Project | PR | Status | Summary |
 | :---: | :---: | :---: | :--- |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1875](https://github.com/corazawaf/coraza/pull/1875) | `Open` | Append unique MIME types across multiple `SecResponseBodyMimeType` directives using whitespace tokenization |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1872](https://github.com/corazawaf/coraza/pull/1872) | `Open` | Enforce Phase 3 response header interruptions on implicit HTTP 200 OK responses in `rwInterceptor` |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1870](https://github.com/corazawaf/coraza/pull/1870) | `Open` | Treat `host:port` syslog audit log targets as TCP instead of misparsing the hostname as a URL scheme |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `Open` | Isolate mutable rule state when adding the same rule across multiple RuleGroups |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `Open` | Emit a warning when a SecRule omits an explicit phase in SecLang |
 
@@ -146,7 +144,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防护与 Android 逆向分析
 
-- 已合并 **10 个上游开源 PR**（Elasticsearch, OpenClash, Microsoft PyRIT, Coraza WAF, Apache OpenNLP, NVIDIA ccluster），另有 **10 个 PR** 审核中。
+- 已合并 **11 个上游开源 PR**（Elasticsearch, OpenClash, Microsoft PyRIT, Coraza WAF, Apache OpenNLP, NVIDIA ccluster），另有 **7 个 PR** 审核中。
 - 共 **17 个公开自研仓库**，代表项目：EnvScope、UsbDetectionBypass、EasyHook、APKAgents、Native-Code-Malware-Detection。
 
 ### 自研项目
@@ -164,7 +162,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
     <tr>
       <td align="center">Android&nbsp;安全</td>
       <td><a href="https://github.com/RytterMohn/EnvScope">EnvScope</a></td>
-      <td align="center">47★</td>
+      <td align="center">49★</td>
       <td>Android 运行环境自检 APK，结合 Kotlin 与 Native C++ 交叉检测 Frida、Xposed/LSPosed、Riru、Zygisk/Magisk 等动态注入痕迹</td>
     </tr>
     <tr>
@@ -228,12 +226,13 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | 项目 | PR | 修复内容 |
 | :---: | :---: | :--- |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1877](https://github.com/corazawaf/coraza/pull/1877) | 为 `httpsWriter` 显式实现 `Close()` 方法，修复未初始化 `io.Closer` 导致的空指针 panic 并释放空闲连接 |
+| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1870](https://github.com/corazawaf/coraza/pull/1870) | 修复 `SecAuditLog` 配置 `host:port` 时把主机名误解析为 URL scheme 导致 syslog 初始化失败的问题 |
 
 #### 搜索、NLP 与基础设施
 
 | 项目 | PR | 修复内容 |
 | :---: | :---: | :--- |
-| [Elasticsearch (79.5k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | 为字段映射响应（field mapping responses）补充变异测试覆盖 |
+| [Elasticsearch (79.6k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | 为字段映射响应（field mapping responses）补充变异测试覆盖 |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1592](https://github.com/apache/opennlp/pull/1592) | 向 2.x 分支回移：在分词器中用 CR/LF 替换分类常量 |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | 在启用 keepNewLines 时使分词器统一采用 UnicodeWhitespace 换行判定 |
 | [NVIDIA ccluster (16★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | 修复检查未启用 ccluster API 的控制平面时的错误上报处理 |
@@ -245,7 +244,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | [OpenClash (28.6k★)](https://github.com/vernesong/OpenClash) | [#5431](https://github.com/vernesong/OpenClash/pull/5431) | fix: verify dashboard index.html and clean up empty residual UI directories |
 
 <details open>
-<summary><strong>审核中 / 进行中的 PR（10 个）</strong></summary>
+<summary><strong>审核中 / 进行中的 PR（7 个）</strong></summary>
 
 #### AI 安全与红队评估
 
@@ -260,9 +259,6 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 
 | 项目 | PR | 状态 | 修复内容 |
 | :---: | :---: | :---: | :--- |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1875](https://github.com/corazawaf/coraza/pull/1875) | `审核中` | 修复 `SecResponseBodyMimeType` 覆盖既有 MIME 类型及空白切分缺陷，改为按空白分词并去重追加 |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1872](https://github.com/corazawaf/coraza/pull/1872) | `审核中` | 修复 HTTP 拦截器在隐式 200 OK 响应路径下未正确执行 Phase 3 拦截规则的问题 |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1870](https://github.com/corazawaf/coraza/pull/1870) | `审核中` | 修复 `SecAuditLog` 配置 `host:port` 时把主机名误解析为 URL scheme 导致 syslog 初始化失败的问题 |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `审核中` | 修复同一规则添加到多个 RuleGroup 时共享可变状态引发的隔离问题 |
 | [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `审核中` | 在 SecLang 解析省略 phase 的规则时输出告警提示 |
 
@@ -280,4 +276,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-12-17T06:22:09Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-12-18T05:44:59Z`</sub>
