@@ -68,7 +68,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
     <tr>
       <td align="center">Automation</td>
       <td><a href="https://github.com/RytterMohn/XDU-Course-Sniper">XDU-Course-Sniper</a></td>
-      <td align="center">11★</td>
+      <td align="center">12★</td>
       <td>Course enrollment automation utility for Xidian University</td>
     </tr>
   </tbody>
@@ -204,7 +204,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
     <tr>
       <td align="center">效率工具</td>
       <td><a href="https://github.com/RytterMohn/XDU-Course-Sniper">XDU-Course-Sniper</a></td>
-      <td align="center">11★</td>
+      <td align="center">12★</td>
       <td>西安电子科技大学选课自动化工具</td>
     </tr>
   </tbody>
@@ -276,4 +276,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-12-19T05:35:43Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-12-20T05:29:08Z`</sub>
