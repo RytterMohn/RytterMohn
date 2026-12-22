@@ -257,7 +257,7 @@
     }
   },
   "snapshot": {
-    "updated_at": "2026-12-21T06:01:58Z",
+    "updated_at": "2026-12-22T06:55:36Z",
     "user_repos": {
       "chaoxingDownload": {
         "stars": 73,
@@ -375,12 +375,12 @@
         "description": "CCluster is an efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle across distributed, multi-cloud GPU infrastructure"
       },
       "NVIDIA/garak": {
-        "stars": 11108,
+        "stars": 12099,
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner"
       },
       "Ylarod/Florida": {
-        "stars": 2329,
+        "stars": 2330,
         "url": "https://github.com/Ylarod/Florida",
         "description": "基础反检测 frida-server / Basic anti-detection frida-server"
       },
@@ -390,22 +390,22 @@
         "description": "Apache OpenNLP"
       },
       "corazawaf/coraza": {
-        "stars": 4128,
+        "stars": 4131,
         "url": "https://github.com/corazawaf/coraza",
         "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library"
       },
       "elastic/elasticsearch": {
-        "stars": 79629,
+        "stars": 79641,
         "url": "https://github.com/elastic/elasticsearch",
         "description": "Free and Open Source, Distributed, RESTful Search Engine"
       },
       "microsoft/PyRIT": {
-        "stars": 5409,
+        "stars": 5417,
         "url": "https://github.com/microsoft/PyRIT",
         "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI."
       },
       "vernesong/OpenClash": {
-        "stars": 28618,
+        "stars": 28630,
         "url": "https://github.com/vernesong/OpenClash",
         "description": "A Clash Client For OpenWrt"
       }
