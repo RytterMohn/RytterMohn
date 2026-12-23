@@ -257,10 +257,10 @@
     }
   },
   "snapshot": {
-    "updated_at": "2026-12-22T06:55:36Z",
+    "updated_at": "2026-12-23T06:24:09Z",
     "user_repos": {
       "chaoxingDownload": {
-        "stars": 73,
+        "stars": 74,
         "language": "JavaScript",
         "description": "超星学习通资源下载脚本（PPT/PDF/视频）：一键选择/批量下载 + 进度提示 + D 键全下 PDF；已发布 GreasyFork，累计下载 1W+。",
         "url": "https://github.com/RytterMohn/chaoxingDownload"
@@ -375,7 +375,7 @@
         "description": "CCluster is an efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle across distributed, multi-cloud GPU infrastructure"
       },
       "NVIDIA/garak": {
-        "stars": 12099,
+        "stars": 12638,
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner"
       },
@@ -385,27 +385,27 @@
         "description": "基础反检测 frida-server / Basic anti-detection frida-server"
       },
       "apache/opennlp": {
-        "stars": 1608,
+        "stars": 1609,
         "url": "https://github.com/apache/opennlp",
         "description": "Apache OpenNLP"
       },
       "corazawaf/coraza": {
-        "stars": 4131,
+        "stars": 4135,
         "url": "https://github.com/corazawaf/coraza",
         "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library"
       },
       "elastic/elasticsearch": {
-        "stars": 79641,
+        "stars": 79660,
         "url": "https://github.com/elastic/elasticsearch",
         "description": "Free and Open Source, Distributed, RESTful Search Engine"
       },
       "microsoft/PyRIT": {
-        "stars": 5417,
+        "stars": 5435,
         "url": "https://github.com/microsoft/PyRIT",
         "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI."
       },
       "vernesong/OpenClash": {
-        "stars": 28630,
+        "stars": 28634,
         "url": "https://github.com/vernesong/OpenClash",
         "description": "A Clash Client For OpenWrt"
       }
