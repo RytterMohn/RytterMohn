@@ -96,7 +96,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 | Project | PR | Summary |
 | :---: | :---: | :--- |
-| [Elasticsearch (79.7k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | Add mutation coverage tests for field mapping responses |
+| [Elasticsearch (79.6k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | Add mutation coverage tests for field mapping responses |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1592](https://github.com/apache/opennlp/pull/1592) | Backport to 2.x: replace category constants with CR and LF in tokenizers |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | Use UnicodeWhitespace line breaks in tokenizers when keepNewLines is enabled |
 | [NVIDIA ccluster (17★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | Report a clear error when inspecting a control plane without the ccluster API |
@@ -114,9 +114,9 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 | Project | PR | Status | Summary |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (12.6k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `Open` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
-| [NVIDIA Garak (12.6k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng` |
-| [NVIDIA Garak (12.6k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `Open` | Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers |
+| [NVIDIA Garak (12.9k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `Open` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
+| [NVIDIA Garak (12.9k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng` |
+| [NVIDIA Garak (12.9k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `Open` | Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers |
 | [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#5042](https://github.com/microsoft/PyRIT/pull/5042) | `Open` | FEAT: add garak PDFInjection scenario |
 
 #### Web Security & WAF
@@ -232,7 +232,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 
 | 项目 | PR | 修复内容 |
 | :---: | :---: | :--- |
-| [Elasticsearch (79.7k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | 为字段映射响应（field mapping responses）补充变异测试覆盖 |
+| [Elasticsearch (79.6k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | 为字段映射响应（field mapping responses）补充变异测试覆盖 |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1592](https://github.com/apache/opennlp/pull/1592) | 向 2.x 分支回移：在分词器中用 CR/LF 替换分类常量 |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | 在启用 keepNewLines 时使分词器统一采用 UnicodeWhitespace 换行判定 |
 | [NVIDIA ccluster (17★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | 修复检查未启用 ccluster API 的控制平面时的错误上报处理 |
@@ -250,9 +250,9 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 
 | 项目 | PR | 状态 | 修复内容 |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (12.6k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `审核中` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
-| [NVIDIA Garak (12.6k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | 修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷 |
-| [NVIDIA Garak (12.6k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `审核中` | 将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开 |
+| [NVIDIA Garak (12.9k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `审核中` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
+| [NVIDIA Garak (12.9k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | 修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷 |
+| [NVIDIA Garak (12.9k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `审核中` | 将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开 |
 | [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#5042](https://github.com/microsoft/PyRIT/pull/5042) | `审核中` | FEAT: add garak PDFInjection scenario |
 
 #### Web 安全与 WAF 防护
@@ -276,4 +276,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-12-23T06:24:09Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-12-24T06:33:21Z`</sub>
