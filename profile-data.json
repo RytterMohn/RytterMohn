@@ -257,10 +257,10 @@
     }
   },
   "snapshot": {
-    "updated_at": "2026-12-24T06:33:21Z",
+    "updated_at": "2026-12-25T06:44:08Z",
     "user_repos": {
       "chaoxingDownload": {
-        "stars": 74,
+        "stars": 75,
         "language": "JavaScript",
         "description": "超星学习通资源下载脚本（PPT/PDF/视频）：一键选择/批量下载 + 进度提示 + D 键全下 PDF；已发布 GreasyFork，累计下载 1W+。",
         "url": "https://github.com/RytterMohn/chaoxingDownload"
@@ -375,37 +375,37 @@
         "description": "CCluster is an efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle across distributed, multi-cloud GPU infrastructure"
       },
       "NVIDIA/garak": {
-        "stars": 12933,
+        "stars": 13058,
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner"
       },
       "Ylarod/Florida": {
-        "stars": 2329,
+        "stars": 2330,
         "url": "https://github.com/Ylarod/Florida",
         "description": "基础反检测 frida-server / Basic anti-detection frida-server"
       },
       "apache/opennlp": {
-        "stars": 1610,
+        "stars": 1612,
         "url": "https://github.com/apache/opennlp",
         "description": "Apache OpenNLP"
       },
       "corazawaf/coraza": {
-        "stars": 4138,
+        "stars": 4140,
         "url": "https://github.com/corazawaf/coraza",
         "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library"
       },
       "elastic/elasticsearch": {
-        "stars": 79556,
+        "stars": 79592,
         "url": "https://github.com/elastic/elasticsearch",
         "description": "Free and Open Source, Distributed, RESTful Search Engine"
       },
       "microsoft/PyRIT": {
-        "stars": 5442,
+        "stars": 5449,
         "url": "https://github.com/microsoft/PyRIT",
         "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI."
       },
       "vernesong/OpenClash": {
-        "stars": 28645,
+        "stars": 28655,
         "url": "https://github.com/vernesong/OpenClash",
         "description": "A Clash Client For OpenWrt"
       }
