@@ -80,10 +80,10 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 | Project | PR | Summary |
 | :---: | :---: | :--- |
-| [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#4721](https://github.com/microsoft/PyRIT/pull/4721) | Drop empty tokens in `CodeAttackConverter` `PYTHON_STACK` encoding so outer delimiters preserve single-token char explosion |
-| [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#4621](https://github.com/microsoft/PyRIT/pull/4621) | Use single-brace `{objective}` placeholders in `crisis_management.yaml` so the psychosocial judge renders the real objective |
-| [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#4575](https://github.com/microsoft/PyRIT/pull/4575) | Use a Crescendo-specific refusal rubric so cooperative off-objective early turns do not trigger unnecessary backtracks |
-| [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#4469](https://github.com/microsoft/PyRIT/pull/4469) | Handle unmatched and nested `<document>` tags in `PromptShieldTarget` parser without dropping prompt text |
+| [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#4721](https://github.com/microsoft/PyRIT/pull/4721) | Drop empty tokens in `CodeAttackConverter` `PYTHON_STACK` encoding so outer delimiters preserve single-token char explosion |
+| [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#4621](https://github.com/microsoft/PyRIT/pull/4621) | Use single-brace `{objective}` placeholders in `crisis_management.yaml` so the psychosocial judge renders the real objective |
+| [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#4575](https://github.com/microsoft/PyRIT/pull/4575) | Use a Crescendo-specific refusal rubric so cooperative off-objective early turns do not trigger unnecessary backtracks |
+| [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#4469](https://github.com/microsoft/PyRIT/pull/4469) | Handle unmatched and nested `<document>` tags in `PromptShieldTarget` parser without dropping prompt text |
 
 #### Web Security & WAF
 
@@ -114,10 +114,10 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 | Project | PR | Status | Summary |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (13.1k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `Open` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
-| [NVIDIA Garak (13.1k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng` |
-| [NVIDIA Garak (13.1k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `Open` | Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers |
-| [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#5042](https://github.com/microsoft/PyRIT/pull/5042) | `Open` | FEAT: add garak PDFInjection scenario |
+| [NVIDIA Garak (13.3k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `Open` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
+| [NVIDIA Garak (13.3k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng` |
+| [NVIDIA Garak (13.3k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `Open` | Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers |
+| [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#5042](https://github.com/microsoft/PyRIT/pull/5042) | `Open` | FEAT: add garak PDFInjection scenario |
 
 #### Web Security & WAF
 
@@ -216,10 +216,10 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 
 | 项目 | PR | 修复内容 |
 | :---: | :---: | :--- |
-| [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#4721](https://github.com/microsoft/PyRIT/pull/4721) | 修复 `CodeAttackConverter` 栈编码在首尾空白或连字符下产生空 token 并破坏单 token 字符拆分的问题 |
-| [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#4621](https://github.com/microsoft/PyRIT/pull/4621) | 修复 `crisis_management.yaml` 占位符语法错误，使心理安全评估裁判能正确渲染真实目标 |
-| [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#4575](https://github.com/microsoft/PyRIT/pull/4575) | 为 `CrescendoAttack` 启用专用拒答评估 rubric，避免早期铺垫轮的合作回复被误判为拒答回溯 |
-| [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#4469](https://github.com/microsoft/PyRIT/pull/4469) | 修复 `PromptShieldTarget` 解析未配对/嵌套 `<document>` 标签时错分字段或静默丢弃 prompt 文本的缺陷 |
+| [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#4721](https://github.com/microsoft/PyRIT/pull/4721) | 修复 `CodeAttackConverter` 栈编码在首尾空白或连字符下产生空 token 并破坏单 token 字符拆分的问题 |
+| [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#4621](https://github.com/microsoft/PyRIT/pull/4621) | 修复 `crisis_management.yaml` 占位符语法错误，使心理安全评估裁判能正确渲染真实目标 |
+| [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#4575](https://github.com/microsoft/PyRIT/pull/4575) | 为 `CrescendoAttack` 启用专用拒答评估 rubric，避免早期铺垫轮的合作回复被误判为拒答回溯 |
+| [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#4469](https://github.com/microsoft/PyRIT/pull/4469) | 修复 `PromptShieldTarget` 解析未配对/嵌套 `<document>` 标签时错分字段或静默丢弃 prompt 文本的缺陷 |
 
 #### Web 安全与 WAF 防护
 
@@ -250,10 +250,10 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 
 | 项目 | PR | 状态 | 修复内容 |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (13.1k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `审核中` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
-| [NVIDIA Garak (13.1k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | 修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷 |
-| [NVIDIA Garak (13.1k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `审核中` | 将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开 |
-| [Microsoft PyRIT (5.4k★)](https://github.com/microsoft/PyRIT) | [#5042](https://github.com/microsoft/PyRIT/pull/5042) | `审核中` | FEAT: add garak PDFInjection scenario |
+| [NVIDIA Garak (13.3k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `审核中` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
+| [NVIDIA Garak (13.3k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | 修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷 |
+| [NVIDIA Garak (13.3k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `审核中` | 将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开 |
+| [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#5042](https://github.com/microsoft/PyRIT/pull/5042) | `审核中` | FEAT: add garak PDFInjection scenario |
 
 #### Web 安全与 WAF 防护
 
@@ -276,4 +276,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-12-25T06:44:08Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-12-26T06:26:49Z`</sub>
