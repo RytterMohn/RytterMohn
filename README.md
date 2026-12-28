@@ -89,8 +89,8 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 | Project | PR | Summary |
 | :---: | :---: | :--- |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1877](https://github.com/corazawaf/coraza/pull/1877) | Implement `Close()` on `httpsWriter` to prevent nil-pointer dereference panic and release idle connections |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1870](https://github.com/corazawaf/coraza/pull/1870) | Treat `host:port` syslog audit log targets as TCP instead of misparsing the hostname as a URL scheme |
+| [Coraza WAF (4.2k★)](https://github.com/corazawaf/coraza) | [#1877](https://github.com/corazawaf/coraza/pull/1877) | Implement `Close()` on `httpsWriter` to prevent nil-pointer dereference panic and release idle connections |
+| [Coraza WAF (4.2k★)](https://github.com/corazawaf/coraza) | [#1870](https://github.com/corazawaf/coraza/pull/1870) | Treat `host:port` syslog audit log targets as TCP instead of misparsing the hostname as a URL scheme |
 
 #### Search, NLP & Infrastructure
 
@@ -99,7 +99,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 | [Elasticsearch (79.7k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | Add mutation coverage tests for field mapping responses |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1592](https://github.com/apache/opennlp/pull/1592) | Backport to 2.x: replace category constants with CR and LF in tokenizers |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | Use UnicodeWhitespace line breaks in tokenizers when keepNewLines is enabled |
-| [NVIDIA ccluster (17★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | Report a clear error when inspecting a control plane without the ccluster API |
+| [NVIDIA ccluster (18★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | Report a clear error when inspecting a control plane without the ccluster API |
 
 #### Other Open Source
 
@@ -114,17 +114,17 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 | Project | PR | Status | Summary |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (13.4k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `Open` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
-| [NVIDIA Garak (13.4k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng` |
-| [NVIDIA Garak (13.4k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `Open` | Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers |
+| [NVIDIA Garak (13.5k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `Open` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
+| [NVIDIA Garak (13.5k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng` |
+| [NVIDIA Garak (13.5k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `Open` | Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers |
 | [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#5042](https://github.com/microsoft/PyRIT/pull/5042) | `Open` | FEAT: add garak PDFInjection scenario |
 
 #### Web Security & WAF
 
 | Project | PR | Status | Summary |
 | :---: | :---: | :---: | :--- |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `Open` | Isolate mutable rule state when adding the same rule across multiple RuleGroups |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `Open` | Emit a warning when a SecRule omits an explicit phase in SecLang |
+| [Coraza WAF (4.2k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `Open` | Isolate mutable rule state when adding the same rule across multiple RuleGroups |
+| [Coraza WAF (4.2k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `Open` | Emit a warning when a SecRule omits an explicit phase in SecLang |
 
 #### Other Open Source
 
@@ -225,8 +225,8 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 
 | 项目 | PR | 修复内容 |
 | :---: | :---: | :--- |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1877](https://github.com/corazawaf/coraza/pull/1877) | 为 `httpsWriter` 显式实现 `Close()` 方法，修复未初始化 `io.Closer` 导致的空指针 panic 并释放空闲连接 |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1870](https://github.com/corazawaf/coraza/pull/1870) | 修复 `SecAuditLog` 配置 `host:port` 时把主机名误解析为 URL scheme 导致 syslog 初始化失败的问题 |
+| [Coraza WAF (4.2k★)](https://github.com/corazawaf/coraza) | [#1877](https://github.com/corazawaf/coraza/pull/1877) | 为 `httpsWriter` 显式实现 `Close()` 方法，修复未初始化 `io.Closer` 导致的空指针 panic 并释放空闲连接 |
+| [Coraza WAF (4.2k★)](https://github.com/corazawaf/coraza) | [#1870](https://github.com/corazawaf/coraza/pull/1870) | 修复 `SecAuditLog` 配置 `host:port` 时把主机名误解析为 URL scheme 导致 syslog 初始化失败的问题 |
 
 #### 搜索、NLP 与基础设施
 
@@ -235,7 +235,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 | [Elasticsearch (79.7k★)](https://github.com/elastic/elasticsearch) | [#166303](https://github.com/elastic/elasticsearch/pull/166303) | 为字段映射响应（field mapping responses）补充变异测试覆盖 |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1592](https://github.com/apache/opennlp/pull/1592) | 向 2.x 分支回移：在分词器中用 CR/LF 替换分类常量 |
 | [Apache OpenNLP (1.6k★)](https://github.com/apache/opennlp) | [#1591](https://github.com/apache/opennlp/pull/1591) | 在启用 keepNewLines 时使分词器统一采用 UnicodeWhitespace 换行判定 |
-| [NVIDIA ccluster (17★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | 修复检查未启用 ccluster API 的控制平面时的错误上报处理 |
+| [NVIDIA ccluster (18★)](https://github.com/NVIDIA/ccluster) | [#304](https://github.com/NVIDIA/ccluster/pull/304) | 修复检查未启用 ccluster API 的控制平面时的错误上报处理 |
 
 #### 其他开源项目
 
@@ -250,17 +250,17 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 
 | 项目 | PR | 状态 | 修复内容 |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (13.4k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `审核中` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
-| [NVIDIA Garak (13.4k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | 修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷 |
-| [NVIDIA Garak (13.4k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `审核中` | 将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开 |
+| [NVIDIA Garak (13.5k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `审核中` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
+| [NVIDIA Garak (13.5k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | 修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷 |
+| [NVIDIA Garak (13.5k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `审核中` | 将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开 |
 | [Microsoft PyRIT (5.5k★)](https://github.com/microsoft/PyRIT) | [#5042](https://github.com/microsoft/PyRIT/pull/5042) | `审核中` | FEAT: add garak PDFInjection scenario |
 
 #### Web 安全与 WAF 防护
 
 | 项目 | PR | 状态 | 修复内容 |
 | :---: | :---: | :---: | :--- |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `审核中` | 修复同一规则添加到多个 RuleGroup 时共享可变状态引发的隔离问题 |
-| [Coraza WAF (4.1k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `审核中` | 在 SecLang 解析省略 phase 的规则时输出告警提示 |
+| [Coraza WAF (4.2k★)](https://github.com/corazawaf/coraza) | [#1868](https://github.com/corazawaf/coraza/pull/1868) | `审核中` | 修复同一规则添加到多个 RuleGroup 时共享可变状态引发的隔离问题 |
+| [Coraza WAF (4.2k★)](https://github.com/corazawaf/coraza) | [#1867](https://github.com/corazawaf/coraza/pull/1867) | `审核中` | 在 SecLang 解析省略 phase 的规则时输出告警提示 |
 
 #### 其他开源项目
 
@@ -276,4 +276,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2026-12-27T06:17:39Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2026-12-28T07:12:09Z`</sub>
