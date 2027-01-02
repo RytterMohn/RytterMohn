@@ -26,7 +26,7 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
     <tr>
       <td align="center">Android&nbsp;Security</td>
       <td><a href="https://github.com/RytterMohn/EnvScope">EnvScope</a></td>
-      <td align="center">50★</td>
+      <td align="center">51★</td>
       <td>Android runtime self-check APK with Kotlin + Native C++ cross-checks for Frida, Xposed/LSPosed, Riru, Zygisk/Magisk, and hook artifacts</td>
     </tr>
     <tr>
@@ -115,9 +115,9 @@ AI Security & Systems Engineer — focusing on LLM Red Teaming, Web/WAF Security
 
 | Project | PR | Status | Summary |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (13.8k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `Open` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
-| [NVIDIA Garak (13.8k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng` |
-| [NVIDIA Garak (13.8k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `Open` | Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers |
+| [NVIDIA Garak (13.9k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `Open` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
+| [NVIDIA Garak (13.9k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `Open` | Fall back to uncorrected bootstrap CI on negative Youden's J and isolate RNG state with `np.random.default_rng` |
+| [NVIDIA Garak (13.9k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `Open` | Expand `WebSocketGenerator` placeholders in a single pass and support `$KEY` expansion in headers |
 
 #### Web Security & WAF
 
@@ -162,7 +162,7 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
     <tr>
       <td align="center">Android&nbsp;安全</td>
       <td><a href="https://github.com/RytterMohn/EnvScope">EnvScope</a></td>
-      <td align="center">50★</td>
+      <td align="center">51★</td>
       <td>Android 运行环境自检 APK，结合 Kotlin 与 Native C++ 交叉检测 Frida、Xposed/LSPosed、Riru、Zygisk/Magisk 等动态注入痕迹</td>
     </tr>
     <tr>
@@ -251,9 +251,9 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 
 | 项目 | PR | 状态 | 修复内容 |
 | :---: | :---: | :---: | :--- |
-| [NVIDIA Garak (13.8k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `审核中` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
-| [NVIDIA Garak (13.8k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | 修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷 |
-| [NVIDIA Garak (13.8k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `审核中` | 将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开 |
+| [NVIDIA Garak (13.9k★)](https://github.com/NVIDIA/garak) | [#2561](https://github.com/NVIDIA/garak/pull/2561) | `审核中` | fix(detectors): score all markdown images in MarkdownExfilContent and bound _MARKDOWN_IMG_REGEX |
+| [NVIDIA Garak (13.9k★)](https://github.com/NVIDIA/garak) | [#2500](https://github.com/NVIDIA/garak/pull/2500) | `审核中` | 修复 `bootstrap_ci` 在 Youden's J 为负时置信区间反转及污染全局 NumPy 随机状态的缺陷 |
+| [NVIDIA Garak (13.9k★)](https://github.com/NVIDIA/garak) | [#2485](https://github.com/NVIDIA/garak/pull/2485) | `审核中` | 将 `WebSocketGenerator` 占位符改为单次扫描替换以防凭证泄漏，并支持连接头 `$KEY` 展开 |
 
 #### Web 安全与 WAF 防护
 
@@ -276,4 +276,4 @@ AI 安全与系统工程开发者 — 聚焦大模型红队安全、Web/WAF 防�
 - Email: `ryttermohn@gmail.com`
 - Blog: [https://www.xuanworld.top](https://www.xuanworld.top)
 
-<sub>Last synced automatically via GitHub Actions: `2027-01-01T07:27:12Z`</sub>
+<sub>Last synced automatically via GitHub Actions: `2027-01-02T06:55:37Z`</sub>
